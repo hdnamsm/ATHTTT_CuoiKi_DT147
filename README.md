@@ -1,10 +1,10 @@
 # Đề tài DT147: Hỗ trợ An ninh mạng Phi chính thức cho Người dùng Gia đình, Mô hình Phát hiện Mối đe dọa Đa nhánh và Trợ lý Bảo vệ Quyền riêng tư
 
-- **Học phần:** An toàn và Bảo mật Hệ thống Thông tin (Năm 2026)
+- Học phần: An toàn và Bảo mật Hệ thống Thông tin (Năm 2026)
 - **Giảng viên hướng dẫn: ThS. Phạm Trọng Huynh
-- **Sinh viên thực hiện:*Nguyễn Tấn Hoàng- MSSV: 1150080016 -Lớp: 11_DH_THMT
-- **Mã đề tài:** `DT147`
-- **Repository GitHub: https://github.com/hdnamsm/ATHTTT_CuoiKi_DT147
+- Sinh viên thực hiện:*Nguyễn Tấn Hoàng- MSSV: 1150080016 -Lớp: 11_DH_THMT
+- Mã đề tài:DT147
+- Repository GitHub: https://github.com/hdnamsm/ATHTTT_CuoiKi_DT147
 
 ---
 
